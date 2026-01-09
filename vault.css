@@ -1,16 +1,34 @@
+
+.font-open-sans{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
 *{
     box-sizing: border-box;
-    margin: 0 auto;
+    margin: 0;
+    padding: 0;
 }
-nav{
-    width: 1600px;
-    height: 92px;
-    margin: 0 auto;
+header{
+padding-top: 40px;
+}
+.nav{
+    gap: 345px;
+    margin: 0px 120px;
     padding: 16px 120px;
+    align-items: center;
+    padding-bottom: 24px;
+
+
 }
 .nav-bar{
     display: flex;
     justify-content: space-between;
+    
+}
+.nav-bar a{
+    font-size: 20px;
+    text-decoration: none;
+    color: #474747;
 }
 .nav-bar .nav-list{
     display: flex;
@@ -29,17 +47,24 @@ nav{
     border-radius: 4px;
     width: 164px;
     height: 44px;
+    cursor: pointer;
 }
-#hero{
-    box-sizing: border-box;
+.hero{
     background-image:url(assets/hero-bg.png);
     background-position: center;
     justify-content: center;
-    display: flex;
+    background-size: cover;
     align-items: center;
+    margin: 0px auto;
 }
 .hero-content{
+    margin: 154.5px 341px;
     text-align: center;
+    border: 1px solid red;
+    color: aliceblue;
+}
+.hero-content p{
+    font-size: larger;
 }
 .hero-content .hero-btn{
     width: 183px;
@@ -48,7 +73,26 @@ nav{
     font-weight: 500;
     line-height: 19px;
     text-align: center;
-
+    border-radius: 7px;
+    color: #30B868;
+    padding-top: 154.5px;
+}
+.hero-content .green{
+    color: #30B868;
+}
+.hero-content .hero-btns{
+    gap: 16px;
+    padding-bottom: 179.5px;
+}
+.hero-content .hero-btns .btn1{
+    background-color: #30B868;
+    color: aliceblue;
+    font-size: large;
+}
+.hero-content .hero-btns .btn2{
+    font-size: large;
+    color: aliceblue;
+    background-color: #001931;
 }
 .hero-content h1{
     font-style: Bold;
@@ -58,5 +102,44 @@ nav{
     text-align: center;
 }
 .features-heading{
-    align-items: center;
+    text-align: center;
+    padding-bottom: 80px;
+}
+.features-heading h2{
+    color:#001931;
+    font-style: Bold;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 58px; 
+}
+.features-boxs{
+    display: flex;
+    width: 1360px;
+    margin: 0 auto;
+    gap: 24px;
+}
+.feature{
+    box-shadow: 0 0 8px 0 #627382; 
+    margin: 0 auto;
+    padding: 24px;
+    max-width: 322px;
+    
+}
+.feature img{
+    margin: 69.5px 131px 170.5px 131px;
+    background-color: rgb(240, 148, 148);
+    max-width: 60px;
+    margin-bottom: 16px;
+}
+.feature h3{
+    font-weight: 600;
+    font-size: 24px;
+   color: #181818;
+   margin-bottom: 16px;
+   font-weight: bold;
+}
+.feature p{
+    font-size: 16px;
+    margin-bottom: 69.5px;
+    line-height: 20px;
 }
